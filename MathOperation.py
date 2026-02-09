@@ -1,6 +1,0 @@
-a=int(input("Enter the First Number: "))
-b=int(input("Enter the Second Number: "))
-print("\nAddition:", a+b)
-print("Substraction:", a-b)
-print("Multiplication:", a*b)
-print("Division:", a/b)
